@@ -1,1 +1,1 @@
-# Aprendendo-L-gica-de-Programa-o-com-Portugol
+# Aprendendo Logica de Programacao com Portugol
